@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homeowarrior — Homoeopathic Exam &amp; Clinical Study Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" data-route="home" aria-label="Homeowarrior Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.75"/>
+            <path d="M12 6.5V17.5M7.5 12H16.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Homeowarrior</strong>
+          <small>Clinical &amp; Exam Desk</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <button class="nav-tab is-active" data-route="home" type="button">Home</button>
+        <button class="nav-tab" data-route="exams" type="button">Exams</button>
+        <button class="nav-tab" data-route="practice" type="button">Practice</button>
+        <button class="nav-tab" data-route="simulator" type="button">Case Simulator</button>
+      </nav>
+
+      <div class="header-meta">
+        <span class="status-pill" id="session-score">Streak: 0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-shell">
+    <!-- HOME VIEW -->
+    <section id="view-home" class="view is-active" aria-labelledby="home-heading">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">BHMS · MD/MS · Medical Officer Preparation</p>
+          <h1 id="home-heading">Disciplined study for homoeopathic exams and real case reasoning.</h1>
+          <p class="lead">
+            Homeowarrior brings together exam-specific syllabi, timed mock tests, subject-wise reading notes,
+            and interactive OPD case simulations in one calm workspace built for AIAPGET, UPSC, and GPSC aspirants.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-route="exams" type="button">Explore Exam Desks</button>
+            <button class="btn btn-secondary" data-route="simulator" type="button">Open Case Simulator</button>
+          </div>
+          <dl class="metric-strip">
+            <div>
+              <dt>Exam Tracks</dt>
+              <dd>AIAPGET · UPSC · GPSC</dd>
+            </div>
+            <div>
+              <dt>Practice Modes</dt>
+              <dd>Timed Mocks &amp; Banks</dd>
+            </div>
+            <div>
+              <dt>Clinical Drills</dt>
+              <dd>3 Multi-Step OPD Cases</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="notice-board" aria-label="Notice Board">
+          <div class="notice-header">
+            <div>
+              <p class="eyebrow">Notice Board</p>
+              <h2>Recent Updates &amp; Exam Alerts</h2>
+            </div>
+            <div class="filter-pills" id="notice-filters" role="group" aria-label="Filter notices">
+              <button class="chip is-active" data-filter="ALL" type="button">All</button>
+              <button class="chip" data-filter="AIAPGET" type="button">AIAPGET</button>
+              <button class="chip" data-filter="UPSC" type="button">UPSC</button>
+              <button class="chip" data-filter="GPSC" type="button">GPSC</button>
+            </div>
+          </div>
+          <ul class="notice-list" id="notice-list"></ul>
+        </aside>
+      </div>
+
+      <section class="section-block">
+        <div class="section-head">
+          <h2>How Homeowarrior Supports Your Preparation</h2>
+          <p>Structured around recall accuracy, differential Materia Medica, and safe clinical triage.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card">
+            <span class="card-kicker">01 · Exams</span>
+            <h3>Syllabus &amp; Mock Series</h3>
+            <p>Switch across AIAPGET, UPSC, and GPSC desks to inspect subject weightages, take timed tests with negative marking, and review explanations.</p>
+            <button class="text-link" data-route="exams" type="button">Go to Exams →</button>
+          </article>
+          <article class="card">
+            <span class="card-kicker">02 · Practice</span>
+            <h3>Subject Reading Notes</h3>
+            <p>Concise guides on Organon, Materia Medica comparisons, Repertory logic, Pharmacy ratios, and OPD red flags for fast revision.</p>
+            <button class="text-link" data-route="practice" type="button">Open Reading Library →</button>
+          </article>
+          <article class="card">
+            <span class="card-kicker">03 · Case Simulator</span>
+            <h3>Guided Case Solving</h3>
+            <p>Work through patient vignettes step by step—weighting modalities, choosing a remedy, and verifying referral safety.</p>
+            <button class="text-link" data-route="simulator" type="button">Start a Case →</button>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- EXAMS VIEW -->
+    <section id="view-exams" class="view" aria-labelledby="exams-heading">
+      <div class="page-head">
+        <div>
+          <p class="eyebrow">Exam Directory</p>
+          <h1 id="exams-heading">Select an Examination Desk</h1>
+          <p class="lead-sm">Each exam opens its dedicated syllabus breakdown, timed mock test series, and topic-tagged question bank.</p>
+        </div>
+      </div>
+
+      <div class="exam-tabs" id="exam-tabs" role="tablist" aria-label="Exams"></div>
+
+      <div class="exam-detail-panel" id="exam-detail"></div>
+    </section>
+
+    <!-- PRACTICE VIEW -->
+    <section id="view-practice" class="view" aria-labelledby="practice-heading">
+      <div class="page-head">
+        <div>
+          <p class="eyebrow">Study Library</p>
+          <h1 id="practice-heading">Homoeopathic Reading Materials &amp; Key Topics</h1>
+          <p class="lead-sm">Filter notes by subject or search high-yield concepts before attempting mock tests.</p>
+        </div>
+        <div class="search-wrap">
+          <label class="sr-only" for="reading-search">Search reading materials</label>
+          <input id="reading-search" type="search" placeholder="Search remedies, aphorisms, triage..." />
+        </div>
+      </div>
+
+      <div class="subject-filters" id="subject-filters" role="group" aria-label="Subject filter"></div>
+      <div class="reading-grid" id="reading-grid"></div>
+    </section>
+
+    <!-- CASE SIMULATOR VIEW -->
+    <section id="view-simulator" class="view" aria-labelledby="simulator-heading">
+      <div class="page-head">
+        <div>
+          <p class="eyebrow">Clinical Reasoning Lab</p>
+          <h1 id="simulator-heading">Interactive Case Simulator</h1>
+          <p class="lead-sm">Solve multi-step cases by evaluating symptoms, selecting the remedy, and confirming follow-up safety.</p>
+        </div>
+      </div>
+
+      <div class="sim-layout">
+        <aside class="case-selector" aria-label="Case list">
+          <h2>Cases</h2>
+          <div id="case-list"></div>
+        </aside>
+        <div class="case-workspace" id="case-workspace"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOCK TEST MODAL / DRAWER -->
+  <div class="modal-backdrop" id="test-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="test-modal-title">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="test-modal-meta">Mock Assessment</p>
+          <h2 id="test-modal-title">Test Title</h2>
+        </div>
+        <div class="modal-controls">
+          <span class="timer-badge" id="test-timer">15:00</span>
+          <button class="btn btn-ghost" id="close-test-modal" type="button">Close</button>
+        </div>
+      </div>
+      <div id="test-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Homeowarrior</strong> · Academic preparation &amp; clinical reasoning workspace. Always follow institutional protocols and emergency referral guidelines in practice.</p>
+      <span id="data-status">Loaded from data/platform-data.json</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

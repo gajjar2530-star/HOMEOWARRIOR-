@@ -1,0 +1,697 @@
+{
+  "meta": {
+    "brand": "Homeowarrior",
+    "tagline": "Structured Homoeopathic Exam Preparation & Clinical Reasoning",
+    "updated": "December 2026"
+  },
+  "notices": [
+    {
+      "id": "n1",
+      "date": "28 Dec 2026",
+      "category": "AIAPGET",
+      "tag": "Admissions",
+      "title": "Postgraduate Counselling & Mop-Up Round Readiness Checklist",
+      "summary": "Verify category certificates, domicile proofs, and NCH-recognized institute codes before preference locking.",
+      "pinned": true
+    },
+    {
+      "id": "n2",
+      "date": "19 Dec 2026",
+      "category": "UPSC",
+      "tag": "Recruitment",
+      "title": "Medical Officer (Homoeopathy) Mains Answer-Writing Focus",
+      "summary": "Emphasis on Organon aphorism integration, repertorial approach, and public health programme alignment.",
+      "pinned": false
+    },
+    {
+      "id": "n3",
+      "date": "11 Dec 2026",
+      "category": "GPSC",
+      "tag": "State Exam",
+      "title": "Gujarat Class-II Homoeopathic Medical Officer Revision Cycle",
+      "summary": "High-yield review of Materia Medica keynote comparisons, forensic jurisprudence, and community medicine.",
+      "pinned": false
+    },
+    {
+      "id": "n4",
+      "date": "03 Dec 2026",
+      "category": "Research",
+      "tag": "Clinical",
+      "title": "Standardised Case Reporting Guidelines for Students",
+      "summary": "Documenting baseline modalities, totality construction, potency rationale, and follow-up grading accurately.",
+      "pinned": false
+    }
+  ],
+  "exams": [
+    {
+      "id": "aiapget",
+      "code": "AIAPGET",
+      "name": "All India Ayush Post Graduate Entrance Test",
+      "authority": "NTA / Ministry of Ayush",
+      "level": "Postgraduate (MD/MS)",
+      "pattern": "120 MCQs \u00b7 480 Marks \u00b7 +4 / -1",
+      "duration": "120 Minutes",
+      "overview": "National entrance examination for admission to MD/MS Homoeopathy courses across government, aided, and deemed institutions.",
+      "syllabus": [
+        {
+          "subject": "Organon of Medicine & Homoeopathic Philosophy",
+          "weight": "High",
+          "topics": [
+            "Aphorisms 1-291 (Hahnemann)",
+            "Susceptibility & Miasmatic Theory",
+            "Posology & Second Prescription"
+          ]
+        },
+        {
+          "subject": "Homoeopathic Materia Medica",
+          "weight": "High",
+          "topics": [
+            "Polychrests & Constitutional Remedies",
+            "Modalities, Causations & Keynotes",
+            "Comparative Drug Pictures"
+          ]
+        },
+        {
+          "subject": "Repertory",
+          "weight": "Medium-High",
+          "topics": [
+            "Kent, Boenninghausen & Boger-Boenninghausen",
+            "Rubric Construction & Cross-References",
+            "Software & Card Repertories"
+          ]
+        },
+        {
+          "subject": "Practice of Medicine, Pathology & Allied Sciences",
+          "weight": "Medium",
+          "topics": [
+            "Systemic Diagnostics & Differential",
+            "Anatomy, Physiology & Biochemistry",
+            "FMT, Community Medicine & Surgery"
+          ]
+        }
+      ],
+      "mockTests": [
+        {
+          "id": "aiapget-m1",
+          "title": "AIAPGET Full-Length Diagnostic Test 01",
+          "durationMinutes": 15,
+          "marksPerQuestion": 4,
+          "negativeMark": 1,
+          "questions": [
+            {
+              "q": "In Organon of Medicine (6th ed.), which aphorism defines the physician's highest and only calling?",
+              "options": [
+                "Aphorism 1",
+                "Aphorism 2",
+                "Aphorism 3",
+                "Aphorism 5"
+              ],
+              "answer": 0,
+              "explanation": "Aphorism 1 states that the physician's highest and only calling is to restore the sick to health, to cure, as it is termed."
+            },
+            {
+              "q": "Which remedy is characteristically worse from warmth of bed and uncovering yet has marked thirst for large quantities of cold water?",
+              "options": [
+                "Pulsatilla nigricans",
+                "Sulphur",
+                "Apis mellifica",
+                "Bryonia alba"
+              ],
+              "answer": 1,
+              "explanation": "Sulphur combines heat/bed-warmth aggravation, burning soles thrust out of bed, and pronounced thirst for large quantities."
+            },
+            {
+              "q": "Boenninghausen's Therapeutic Pocket Book is primarily structured around which concept?",
+              "options": [
+                "Concordances alone",
+                "Complete symptom (location, sensation, modality, concomitant)",
+                "Clinical organ affinities only",
+                "Tautopathy"
+              ],
+              "answer": 1,
+              "explanation": "Boenninghausen emphasized the doctrine of completeness and transferability across parts of the symptom."
+            },
+            {
+              "q": "Which miasm is predominantly associated with tissue destruction, ulceration, and nocturnal aggravation?",
+              "options": [
+                "Psora",
+                "Sycotic",
+                "Syphilitic",
+                "Tubercular"
+              ],
+              "answer": 2,
+              "explanation": "The syphilitic miasm is classically linked to destructive pathology, ulceration, and night-time aggravation."
+            },
+            {
+              "q": "In Kent's Repertory, what does plain Roman type indicate?",
+              "options": [
+                "Third grade (lowest)",
+                "Second grade",
+                "First grade (highest)",
+                "Clinical verification only"
+              ],
+              "answer": 0,
+              "explanation": "Kent used Roman (1st/lowest grade), Italic (2nd grade), and Bold/SMALL CAPS (3rd/highest grade)."
+            }
+          ]
+        },
+        {
+          "id": "aiapget-m2",
+          "title": "Organon & Materia Medica Rapid Sprint",
+          "durationMinutes": 10,
+          "marksPerQuestion": 4,
+          "negativeMark": 1,
+          "questions": [
+            {
+              "q": "According to Hahnemann, the totality of symptoms represents:",
+              "options": [
+                "Only objective lab findings",
+                "The outward reflected image of the inner derangement",
+                "Chief complaint duration",
+                "Family history alone"
+              ],
+              "answer": 1,
+              "explanation": "Aphorism 7-18 establish the totality of symptoms as the sole indication for remedy selection."
+            },
+            {
+              "q": "Which remedy has a marked desire for ice-cold drinks that are vomited as soon as they become warm in the stomach?",
+              "options": [
+                "Phosphorus",
+                "Arsenicum album",
+                "Ipecacuanha",
+                "Nux vomica"
+              ],
+              "answer": 0,
+              "explanation": "Phosphorus is classic for thirst for cold water/ice which is thrown up once warmed in the stomach."
+            },
+            {
+              "q": "What is the recommended action in Aphorism 248 when the same remedy continues to improve the patient steadily?",
+              "options": [
+                "Repeat in higher potency daily",
+                "Change remedy immediately",
+                "Do not repeat; let action continue",
+                "Alternate with placebo every hour"
+              ],
+              "answer": 2,
+              "explanation": "As long as improvement continues uninterruptedly, repetition should be avoided."
+            }
+          ]
+        }
+      ],
+      "questionBank": [
+        {
+          "id": "qb-a1",
+          "topic": "Organon",
+          "difficulty": "Moderate",
+          "question": "Which foot-note in Organon discusses the 'dynamis' and vital force most explicitly in relation to susceptibility?",
+          "options": [
+            "Aphorism 9 footnote",
+            "Aphorism 11 footnote",
+            "Aphorism 29 footnote",
+            "Aphorism 67 footnote"
+          ],
+          "answer": 0,
+          "explanation": "The footnote to Aphorism 9 explains the immaterial, spirit-like vital force (autocracy) governing the organism."
+        },
+        {
+          "id": "qb-a2",
+          "topic": "Materia Medica",
+          "difficulty": "Easy",
+          "question": "Marked aversion to company yet dread of being alone, with weeping when spoken to, points to:",
+          "options": [
+            "Natrum muriaticum",
+            "Sepia officinalis",
+            "Lycopodium clavatum",
+            "Staphysagria"
+          ],
+          "answer": 0,
+          "explanation": "Natrum muriaticum exhibits consolation aggravation, reserved grief, and desire for solitude."
+        },
+        {
+          "id": "qb-a3",
+          "topic": "Repertory",
+          "difficulty": "Hard",
+          "question": "In Boger Boenninghausen's Characteristics & Repertory (BBCR), causation is integrated directly with:",
+          "options": [
+            "Time modalities only",
+            "Pathological generals and localities",
+            "Pediatric dosages",
+            "Pharmacy vehicles"
+          ],
+          "answer": 1,
+          "explanation": "BBCR bridges classical Boenninghausen analysis with pathology, causation, and time modalities."
+        },
+        {
+          "id": "qb-a4",
+          "topic": "Pharmacy",
+          "difficulty": "Moderate",
+          "question": "The centesimal scale ratio of drug substance to vehicle in Hahnemannian preparation is:",
+          "options": [
+            "1 : 9",
+            "1 : 99",
+            "1 : 499",
+            "1 : 999"
+          ],
+          "answer": 1,
+          "explanation": "Centesimal scale uses 1 part medicine to 99 parts vehicle."
+        }
+      ]
+    },
+    {
+      "id": "upsc",
+      "code": "UPSC",
+      "name": "UPSC Homoeopathic Medical Officer / Research Cadre",
+      "authority": "Union Public Service Commission",
+      "level": "Gazetted / Officer Cadre",
+      "pattern": "Objective Screening + Interview / Case Assessment",
+      "duration": "120 Minutes (Screening)",
+      "overview": "Competitive selection emphasizing depth of clinical judgment, administrative clarity, pharmacovigilance, and classical homoeopathic principles.",
+      "syllabus": [
+        {
+          "subject": "Classical Therapeutics & Case Management",
+          "weight": "High",
+          "topics": [
+            "Acute vs Chronic Prescribing",
+            "Second Prescription & Palliation",
+            "Adverse Drug Reactions & Interference"
+          ]
+        },
+        {
+          "subject": "Materia Medica & Comparative Analysis",
+          "weight": "High",
+          "topics": [
+            "Constitutional Differentials",
+            "Toxicology & Antidotes",
+            "Special Remedies in Geriatrics"
+          ]
+        },
+        {
+          "subject": "Public Health, Epidemiology & Ethics",
+          "weight": "Medium-High",
+          "topics": [
+            "National Ayush Missions",
+            "Biostatistics & Study Designs",
+            "Medical Jurisprudence & Consent"
+          ]
+        },
+        {
+          "subject": "Systemic Medicine & Emergencies",
+          "weight": "Medium",
+          "topics": [
+            "Red-Flag Triage & Referral Criteria",
+            "Metabolic & Cardiopulmonary Disorders",
+            "Infectious Disease Surveillance"
+          ]
+        }
+      ],
+      "mockTests": [
+        {
+          "id": "upsc-m1",
+          "title": "UPSC Officer Screening Mock 01",
+          "durationMinutes": 12,
+          "marksPerQuestion": 3,
+          "negativeMark": 1,
+          "questions": [
+            {
+              "q": "In a patient presenting with progressive dyspnoea, cyanosis, and marked pedal oedema, the primary clinical duty of a Medical Officer is:",
+              "options": [
+                "Wait 48 hours for constitutional repertorization",
+                "Stabilize/refer immediately for acute cardiopulmonary care",
+                "Administer high potency without examination",
+                "Discontinue all prior antihypertensives abruptly"
+              ],
+              "answer": 1,
+              "explanation": "Red-flag cardiopulmonary compromise requires urgent stabilization and appropriate referral."
+            },
+            {
+              "q": "Which principle governs antidote selection in accidental crude poisoning?",
+              "options": [
+                "Strict constitutional simillimum only",
+                "Immediate supportive toxicology & specific antidote",
+                "LM potency repetition",
+                "Dry brushing"
+              ],
+              "answer": 1,
+              "explanation": "Crude toxicity demands emergency medical toxicology protocols first."
+            },
+            {
+              "q": "Under ethical clinical governance, informed consent requires:",
+              "options": [
+                "Verbal assurance to relatives only",
+                "Disclosure of alternatives, limitations, and voluntary agreement",
+                "Signed form after discharge",
+                "No mention of referral thresholds"
+              ],
+              "answer": 1,
+              "explanation": "Valid consent is voluntary, informed, and documented prior to intervention."
+            }
+          ]
+        }
+      ],
+      "questionBank": [
+        {
+          "id": "qb-u1",
+          "topic": "Ethics & Jurisprudence",
+          "difficulty": "Moderate",
+          "question": "Privileged communication in medical practice may be legally overridden during:",
+          "options": [
+            "Routine insurance queries without consent",
+            "Court subpoena or notifiable disease mandate",
+            "Academic seminars",
+            "Social media case discussion"
+          ],
+          "answer": 1,
+          "explanation": "Statutory reporting obligations and judicial orders supersede routine confidentiality."
+        },
+        {
+          "id": "qb-u2",
+          "topic": "Clinical Therapeutics",
+          "difficulty": "Hard",
+          "question": "When a well-selected remedy produces brief aggravation followed by clear improvement, the appropriate management is:",
+          "options": [
+            "Antidote immediately",
+            "Switch to lower potency",
+            "Observe and await completion of action",
+            "Combine two remedies"
+          ],
+          "answer": 2,
+          "explanation": "Homoeopathic aggravation proportional to the case is a favourable prognostic sign."
+        }
+      ]
+    },
+    {
+      "id": "gpsc",
+      "code": "GPSC",
+      "name": "GPSC Homoeopathic Medical Officer (Class-II)",
+      "authority": "Gujarat Public Service Commission",
+      "level": "State Service (Class-II)",
+      "pattern": "Objective Paper \u00b7 State Health & Ayush Focus",
+      "duration": "120 Minutes",
+      "overview": "State-level recruitment examination testing core homoeopathic mastery, rapid MCQ accuracy, community health programs, and forensic basics.",
+      "syllabus": [
+        {
+          "subject": "Organon, Philosophy & Homoeopathic Pharmacy",
+          "weight": "High",
+          "topics": [
+            "Scale Conversions & Vehicles",
+            "Law of Similars & Potentization",
+            "Case-Taking Standards"
+          ]
+        },
+        {
+          "subject": "Materia Medica (Keynotes & Differentials)",
+          "weight": "High",
+          "topics": [
+            "Respiratory, GI & Dermatological Remedies",
+            "Modalities & Concomitants",
+            "Pediatric & Maternal Prescribing"
+          ]
+        },
+        {
+          "subject": "Community Medicine & State Programmes",
+          "weight": "Medium-High",
+          "topics": [
+            "Immunization Schedules & Screening",
+            "Vector-Borne & Non-Communicable Control",
+            "Vital Statistics Indicators"
+          ]
+        },
+        {
+          "subject": "Anatomy, Physiology, Pathology & FMT",
+          "weight": "Medium",
+          "topics": [
+            "Cranial Nerves & Autonomic Pathways",
+            "Inflammation & Wound Healing",
+            "Toxicology & Medico-Legal Procedures"
+          ]
+        }
+      ],
+      "mockTests": [
+        {
+          "id": "gpsc-m1",
+          "title": "GPSC Class-II Practice Test 01",
+          "durationMinutes": 12,
+          "marksPerQuestion": 1,
+          "negativeMark": 0.25,
+          "questions": [
+            {
+              "q": "Which remedy is classically indicated for stitching chest pains aggravated by least motion and relieved by firm pressure?",
+              "options": [
+                "Bryonia alba",
+                "Belladonna",
+                "Gelsemium",
+                "Spigelia"
+              ],
+              "answer": 0,
+              "explanation": "Bryonia alba is renowned for stitching pains worse from motion and better from pressure/lying on painful side."
+            },
+            {
+              "q": "Infant Mortality Rate (IMR) measures deaths under:",
+              "options": [
+                "1 month per 1,000 live births",
+                "1 year per 1,000 live births",
+                "5 years per 1,000 live births",
+                "1 year per 10,000 population"
+              ],
+              "answer": 1,
+              "explanation": "IMR is defined as infant deaths below 1 completed year per 1,000 live births."
+            },
+            {
+              "q": "Which vehicle is standard for preparing mother tinctures of fresh plants containing high moisture?",
+              "options": [
+                "Dispensing alcohol",
+                "Strong alcohol / calibrated ratio",
+                "Glycerin only",
+                "Sugar of milk"
+              ],
+              "answer": 1,
+              "explanation": "Plant moisture content determines the alcohol strength required for extraction."
+            }
+          ]
+        }
+      ],
+      "questionBank": [
+        {
+          "id": "qb-g1",
+          "topic": "Materia Medica",
+          "difficulty": "Easy",
+          "question": "Thirstlessness with dryness of mouth and changeable modalities is a hallmark of:",
+          "options": [
+            "Pulsatilla nigricans",
+            "China officinalis",
+            "Veratrum album",
+            "Calcarea carbonica"
+          ],
+          "answer": 0,
+          "explanation": "Pulsatilla famously combines a dry mouth with absence of thirst and shifting symptoms."
+        },
+        {
+          "id": "qb-g2",
+          "topic": "Community Medicine",
+          "difficulty": "Moderate",
+          "question": "Cold chain vaccine storage temperature for most routine PHC vaccines is:",
+          "options": [
+            "-20 C to -10 C",
+            "+2 C to +8 C",
+            "+15 C to +25 C",
+            "0 C exact"
+          ],
+          "answer": 1,
+          "explanation": "Standard ILR/cold-chain maintenance is +2 C to +8 C."
+        }
+      ]
+    }
+  ],
+  "readingMaterials": [
+    {
+      "id": "rm-organon",
+      "subject": "Organon of Medicine",
+      "level": "Core Foundation",
+      "readTime": "8 min read",
+      "title": "Susceptibility, Vital Force & Second Prescription Logic",
+      "keyPoints": [
+        "Differentiate true recurrence from disposition and suppression before changing the remedy.",
+        "Match potency and repetition intervals to vitality and sensitivity (Aphorisms 245-248).",
+        "Avoid premature antidoting when clinical direction follows Hering's Law."
+      ],
+      "summary": "Hahnemann's therapeutic architecture treats symptoms as dynamic expressions of altered susceptibility. High-yield exam traps often confuse palliation of incurable pathology with cure of functional disturbance. Always map the direction of recovery before altering the prescription."
+    },
+    {
+      "id": "rm-mm",
+      "subject": "Materia Medica",
+      "level": "Comparative Notes",
+      "readTime": "10 min read",
+      "title": "Thermal & Thirst Matrices: Bryonia, Pulsatilla, Sulphur & Arsenicum",
+      "keyPoints": [
+        "Bryonia: dry mucous membranes, large thirst, motion aggravation, stillness relief.",
+        "Pulsatilla: thirstlessness despite dryness, weepiness, open-air relief, shifting pains.",
+        "Arsenicum album: small frequent sips, midnight restlessness, prostration, burning relieved by heat."
+      ],
+      "summary": "Exam questions rarely test isolated symptoms in isolation; they test contrast. Build mental grids pairing thermal response, thirst pattern, and mental state to eliminate look-alike distractors quickly."
+    },
+    {
+      "id": "rm-repertory",
+      "subject": "Repertory",
+      "level": "Methodology",
+      "readTime": "7 min read",
+      "title": "From Narrative to Rubric: Avoiding Over-Repertorization",
+      "keyPoints": [
+        "Select 3-5 characteristic, uncommon, or strongly modalized symptoms rather than 20 common ones.",
+        "Respect structural assumptions of Kent (hierarchical) vs Boenninghausen (polar/complete).",
+        "Verify final candidates against Materia Medica drug pictures."
+      ],
+      "summary": "Repertory is a filter, not an oracle. Over-selecting common general rubrics dilutes remedies with strong keynote correspondence and inflates false positives."
+    },
+    {
+      "id": "rm-pharmacy",
+      "subject": "Homoeopathic Pharmacy",
+      "level": "High-Yield Facts",
+      "readTime": "6 min read",
+      "title": "Scales, Vehicles, Trituration & Posology Essentials",
+      "keyPoints": [
+        "Decimal (1:9), Centesimal (1:99), and 50-Millesimal (1:50,000) preparation logic.",
+        "Globule sizing, medicated pillules, and alcoholometry awareness.",
+        "Good Manufacturing Practice (GMP) documentation and storage stability."
+      ],
+      "summary": "Pharmacy questions reward exact ratio recall and clean distinction between attenuation methods (succussion vs trituration) and dispensing vehicles."
+    },
+    {
+      "id": "rm-clinical",
+      "subject": "Practice of Medicine & Triage",
+      "level": "Clinical Safety",
+      "readTime": "9 min read",
+      "title": "Red-Flag Recognition & Referral Boundaries in OPD",
+      "keyPoints": [
+        "Acute chest pain with autonomic diaphoresis, focal neurology, or severe hypoxia require urgent referral.",
+        "Document baseline vitals, comorbidities, and concurrent allopathic regimens.",
+        "Communicate clear return precautions to patients and caregivers."
+      ],
+      "summary": "Officer-level exams and real-world practice both test clinical maturity: knowing when homoeopathic care complements treatment versus when immediate emergency referral is mandatory."
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-1",
+      "code": "CASE 01",
+      "title": "Acute Febrile Rhinitis with Stitching Pleuritic Pain",
+      "setting": "OPD \u00b7 Adult Male, 29 yrs",
+      "difficulty": "Foundational",
+      "vignette": "Presented 36 hours after exposure to cold wind with high fever, dry hacking cough, sharp right-sided chest pain worse on deep inspiration or turning, dry lips, and marked thirst for large glasses of cold water. Prefers lying completely still on the right side.",
+      "vitals": "Temp 38.9 C \u00b7 HR 102/min \u00b7 SpO2 98% RA \u00b7 BP 124/78 mmHg",
+      "steps": [
+        {
+          "prompt": "Step 1: Which symptom group carries the highest prescribing weight?",
+          "options": [
+            "Stitching pain aggravated by slightest motion + stillness relief + dry mucosa",
+            "Presence of fever alone",
+            "Age of the patient"
+          ],
+          "correct": 0,
+          "feedback": "Characteristic modalities (motion aggravation, relief by pressure/stillness) anchor the totality."
+        },
+        {
+          "prompt": "Step 2: Select the most accurate simillimum.",
+          "options": [
+            "Bryonia alba 30C",
+            "Gelsemium sempervirens 30C",
+            "Apis mellifica 30C"
+          ],
+          "correct": 0,
+          "feedback": "Bryonia alba directly matches dry mucous membranes, large thirst, and motion-aggravated stitching pain."
+        },
+        {
+          "prompt": "Step 3: What is the safest follow-up plan?",
+          "options": [
+            "Reassess within 24 hours; monitor SpO2 and refer immediately if dyspnoea or hypoxia develops",
+            "Ignore vitals for 7 days",
+            "Alternate 3 remedies every 2 hours"
+          ],
+          "correct": 0,
+          "feedback": "Acute respiratory infections require structured short-interval monitoring and clear referral thresholds."
+        }
+      ]
+    },
+    {
+      "id": "case-2",
+      "code": "CASE 02",
+      "title": "Post-Grief Migraine with Consolation Aversion",
+      "setting": "Chronic Clinic \u00b7 Female, 24 yrs",
+      "difficulty": "Intermediate",
+      "vignette": "Throbbing frontal headaches for 14 months starting after relocation and loss of a close mentor. Worse from mid-morning sun and emotional consolation; feels better in cool open air. Craves salt, has dry lips with cracked centre, and prefers solitude despite quiet sadness.",
+      "vitals": "Temp 36.7 C \u00b7 HR 74/min \u00b7 BP 112/72 mmHg \u00b7 Hb 12.1 g/dL",
+      "steps": [
+        {
+          "prompt": "Step 1: Identify the core constitutional keynote.",
+          "options": [
+            "Suppressed grief with aversion to consolation and sun aggravation",
+            "Intense thirst for warm milk with drowsiness",
+            "Sudden violent delirium with red face"
+          ],
+          "correct": 0,
+          "feedback": "Ailments from grief/disappointment, consolation aggravation, and sun headache are classic markers."
+        },
+        {
+          "prompt": "Step 2: Choose the primary constitutional remedy.",
+          "options": [
+            "Natrum muriaticum 200C",
+            "Belladonna 200C",
+            "Nux vomica 200C"
+          ],
+          "correct": 0,
+          "feedback": "Natrum muriaticum fits the mental state, salt craving, mapped lip fissure, and sun modality."
+        },
+        {
+          "prompt": "Step 3: How should you evaluate the first 4-week follow-up?",
+          "options": [
+            "Track headache frequency, intensity, sleep, and emotional equilibrium before repeating",
+            "Change remedy if one mild headache occurs on day 3",
+            "Increase potency weekly regardless of response"
+          ],
+          "correct": 0,
+          "feedback": "Chronic constitutional cases are judged by trend lines across weeks rather than single-day fluctuations."
+        }
+      ]
+    },
+    {
+      "id": "case-3",
+      "code": "CASE 03",
+      "title": "Nocturnal Anxiety, Burning Epigastrium & Triage Check",
+      "setting": "OPD \u00b7 Male, 52 yrs",
+      "difficulty": "Clinical Judgment",
+      "vignette": "Burning epigastric pain and anxiety between midnight and 2 AM, restlessness, and preference for small sips of warm water. History of hypertension and NSAID overuse. No crushing retrosternal radiation; ECG normal in clinic.",
+      "vitals": "Temp 36.9 C \u00b7 HR 84/min \u00b7 BP 138/86 mmHg \u00b7 SpO2 99% RA",
+      "steps": [
+        {
+          "prompt": "Step 1: Before prescribing, what essential safety measure is required?",
+          "options": [
+            "Review NSAID exposure, screen for GI bleed red flags, and coordinate medical workup",
+            "Tell patient to double NSAID dose",
+            "Skip abdominal palpation"
+          ],
+          "correct": 0,
+          "feedback": "Drug-induced gastritis and cardiac mimics must be evaluated alongside homoeopathic case-taking."
+        },
+        {
+          "prompt": "Step 2: Which remedy aligns best with the homoeopathic totality?",
+          "options": [
+            "Arsenicum album",
+            "Colocynthis",
+            "Graphites"
+          ],
+          "correct": 0,
+          "feedback": "Midnight aggravation, burning relieved by warmth, restlessness, and small sips typify Arsenicum album."
+        },
+        {
+          "prompt": "Step 3: What instruction completes responsible care?",
+          "options": [
+            "Advise immediate emergency care for haematemesis, melaena, syncope, or chest pain",
+            "No warning signs needed",
+            "Schedule next visit in 6 months"
+          ],
+          "correct": 0,
+          "feedback": "Explicit red-flag counselling protects patient safety in acid-peptic presentations."
+        }
+      ]
+    }
+  ]
+}
